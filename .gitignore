@@ -50,3 +50,6 @@ arcade/dist/
 
 # Wrangler local state
 .wrangler/
+CLAUDE.md
+wiki/
+raw/
